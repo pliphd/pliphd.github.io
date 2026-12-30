@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>The iNap Study - Laboratory for Sleep and Digital Health</title>
+  <meta name="description" content="The Laboratory for Sleep and Digital Health is a cross-disciplinary research lab committed to understanding and promoting successful aging. The PI is Dr. Peng Li at Massachussetts General Hospital and Harvard Medical School. The research theme in this lab include sleep and circadian physiology, cardiovascular function and cardiovascular dynamics, cognitive neuroscience, biomedical engineering, biomedical signal processing, nonlinear dynamics, cohort studies, and epidemiological research. Dr. Peng Li has obtained a multi-disciplinary training on biomedical engineering, nonlinear dynamics in cardiovascular physiology, and sleep.
+">
+  <link rel="shortcut icon" type="image/x-icon" href="https://pliphd.github.io/assets/images/logopic/favicon.png">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  
+  <!-- some awesome icon support -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.2/font/bootstrap-icons.css" integrity="sha384-b6lVK+yci+bfDmaY1u0zE8YYJt0TZxLEAFyYSLHId4xoVvsrQu3INevFKo+Xir8e" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <script src="https://kit.fontawesome.com/09c87fe897.js" crossorigin="anonymous"></script>
+
+  <!-- font -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- fancybox -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.css"/>
+
+</head>
+
+
+  <body>
+
+    <!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-THKBXKR"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<nav class="navbar sticky-top navbar-expand-lg navbar-light bg-white py-custom">
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#navbarColor02" aria-controls="navbarColor02">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <a class="navbar-brand px-3" href="https://pliphd.github.io/">
+        <img src="https://pliphd.github.io/assets/images/logopic/favicon.png" width="55" height="55" style="margin-right:5px; vertical-align: bottom; float: left" class="d-inline-block" alt="">
+        <div class="nav-title">Laboratory for Sleep and Digital Health</div>
+    </a>
+    <div class="offcanvas offcanvas-start" tabindex="-1" data-bs-scroll="true" data-bs-backdrop="false" id="navbarColor02">
+        <div class="offcanvas-header">
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                
+                 
+                <li class="nav-item">
+                    <a class="nav-link" href="https://pliphd.github.io/">Home</a>
+                </li>
+                
+                
+                 
+                <li class="nav-item">
+                    <a class="nav-link" href="https://pliphd.github.io/news/">News</a>
+                </li>
+                
+                
+                
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Research</a>
+                    <ul class="dropdown-menu dropdown-menu-end">                      
+                        
+                        <li>
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/focus_areas/">Focus Areas</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            <ul class="dropend">
+                                
+                                <li><a class="dropdown-item dropdown-toggle" href="https://pliphd.github.io/focus_areas/sleep_nap_and_cognitive_aging/">Sleep, Nap, &amp; Cognitive Aging</a></li>
+                                
+                                <li><a class="dropdown-item dropdown-toggle" href="https://pliphd.github.io/focus_areas/physiological_complexity_and_biomedical_signal_processing/">Physiological Complexity &amp; Biomedical Signal Processing</a></li>
+                                
+                            </ul>
+                            
+                            -->
+                        </li>
+                        
+                        <li>
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/projects/">Projects</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                        <li>
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/publications/">Publications</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                        <li>
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/videos/">Videos</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                        <li>
+                            
+                            <hr class="dropdown-divider">
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/roots/">The ROOTS Study</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                        <li>
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/dexter/">The DEXTER Study</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                        <li>
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/inap/">The iNap Study</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                    </ul>
+                </li>
+                
+                
+                
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Resources</a>
+                    <ul class="dropdown-menu dropdown-menu-end">                      
+                        
+                        <li>
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/resources/EzActi-A-Software-Application-for-Actigraphy-Analysis/">ezActi</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                        <li>
+                            
+                            <hr class="dropdown-divider">
+                            
+                            
+                            <h6 class="dropdown-header">Learning (lab members)</h6>
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/learn/">Signals, Time Series &amp; Entropy <i class="bi bi-lock-fill small"></i></a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                    </ul>
+                </li>
+                
+                
+                
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown" href="#" role="button" aria-haspopup="true" aria-expanded="false">Team</a>
+                    <ul class="dropdown-menu dropdown-menu-end">                      
+                        
+                        <li>
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/people/">People</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                        <li>
+                            
+                            
+                            <a class="dropdown-item" href="https://pliphd.github.io/photos/">Photos</a>
+                            <!-- subsub category doesn't work well, still in development -->
+                            <!--
+                            
+                            -->
+                        </li>
+                        
+                    </ul>
+                </li>
+                
+                
+                 
+                <li class="nav-item">
+                    <a class="nav-link" href="https://pliphd.github.io/blogs/">Blogs</a>
+                </li>
+                
+                
+                 
+                <li class="nav-item">
+                    <a class="nav-link" href="https://pliphd.github.io/contact/">Contact</a>
+                </li>
+                
+                
+            </ul>
+        </div>
+    </div>
+</nav>
+
+    <div class="container-fluid row">
+<div id="gridid" class="col-sm-12 col-xs-12">
+  <div class="py-4">
+  <h2><u>I</u>ntegrative <u>Nap</u>ping Assessment and Alzheimer’s Pathophysiology (iNap)</h2>
+</div>
+
+<div class="pb-3"></div>
+
+<div class="container-fluid row">
+  <!-- top container -->
+
+  <div class="col-sm-4 col-md-3">
+    <!-- sidebar col -->
+    <div class="sidebar text-primary">
+      <h4><a href="/inap/">The iNap Study</a></h4>
+      <ul class="h5">
+<a href="#inap-intro" style="margin-bottom:5px"><i class="bi bi-info-circle blink_me" style="margin-right:5px" aria-hidden="true"></i>About</a><br />
+<a href="#inap-approach" style="margin-bottom:5px"><i class="bi bi-clipboard-data blink_me" style="margin-right:5px" aria-hidden="true"></i>Study Approach</a><br />
+<a href="#inap-news" style="margin-bottom:5px"><i class="bi bi-bell blink_me" style="margin-right:5px" aria-hidden="true"></i>News</a><br />
+<a href="#inap-get-involved" style="margin-bottom:5px"><i class="bi bi-person-add blink_me" style="margin-right:5px" aria-hidden="true"></i>Get Involved</a><br />
+<a href="#inap-researchers" style="margin-bottom:5px"><i class="bi bi-people blink_me" style="margin-right:5px" aria-hidden="true"></i>Researchers</a><br />
+<a href="#inap-sponsors" style="margin-bottom:5px"><i class="bi bi-award blink_me" style="margin-right:5px" aria-hidden="true"></i>Sponsors</a><br />
+<a href="#inap-support" style="margin-bottom:5px"><i class="bi bi-cash-coin blink_me" style="margin-right:5px" aria-hidden="true"></i>Make a Gift</a><br />
+</ul>
+    </div>
+  </div>
+  <!-- end sidebar col -->
+
+  <div class="col-sm-8 col-md-9">
+    <!-- main content col -->
+
+    <section id="inap-intro" class="section study-section" aria-labelledby="inap-intro-title">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-6 text-center">
+            <div class="section-title">
+              <h2 id="inap-intro-title">About iNap</h2>
+            </div>
+          </div>
+        </div>
+
+        <p>
+<img src="/assets/images/research/inap.png" class="img-fluid" alt="iNap study icon: a daytime sun with a closed, napping eye above a sleep EEG trace" width="15%" style="float: left; margin: 0 10px 0 0;" />
+<strong>iNap is a multi-site study funded by the National Institute on Aging (R01AG103730) that will comprehensively profile daytime napping in older adults and examine how napping relates to cognitive health and Alzheimer’s disease and related dementias (AD/ADRD).</strong></p>
+
+        <p>Daytime napping is common in later life. Our prior research using wrist-worn activity monitors (actigraphy) found that more daytime napping, and a larger share of naps taken in the morning, were among the strongest predictors of dementia risk and faster cognitive decline—and that naps become longer and more frequent as people move from normal cognition toward dementia. Napping patterns may therefore be early, changing signals of AD/ADRD.</p>
+
+        <p>Several questions stand in the way of putting these findings to use:</p>
+        <ul>
+<li>Actigraphy cannot reliably tell a nap from quiet rest, and it cannot show what happens inside a nap, such as deep (slow-wave) sleep or REM sleep.</li>
+<li>It is unclear which napping characteristics are tied to the biology of AD/ADRD.</li>
+<li>Intentional, planned naps may be restorative, while unintended dozing may signal a problem&mdash;but the two are rarely distinguished.</li>
+<li>Napping customs differ across cultures. Midday naps are common and encouraged in Chinese communities and less common in the United States, and we do not yet know whether the link between napping and AD/ADRD differs between Chinese American and non-Hispanic White older adults.</li>
+</ul>
+      </div>
+    </section>
+
+    <div class="pb-5"></div>
+
+    <section id="inap-approach" class="section study-section bg-light" aria-labelledby="inap-approach-title">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-6 text-center">
+            <div class="section-title">
+              <h2 id="inap-approach-title">Study Approach</h2>
+            </div>
+          </div>
+        </div>
+
+        <p><strong>iNap measures naps with a multimodal approach</strong> that combines home-based, 24-hour electroencephalography (EEG) with actigraphy and nap/sleep diaries. A nap is defined as an EEG-confirmed sleep episode outside a person’s usual nighttime sleep window. This lets us separate true naps from quiet wakefulness, see the structure of each nap, and learn whether it was planned.</p>
+
+        <h5>Who will take part</h5>
+        <p>iNap will enroll 150 adults aged 65 and older, including people with normal cognition and people with mild cognitive impairment (MCI):</p>
+        <ul>
+<li><strong>Boston (Massachusetts General Hospital):</strong> 75 older adults, predominantly of non-Hispanic White background.</li>
+<li><strong>San Francisco (University of California, San Francisco):</strong> 75 older Chinese adults, enrolled through the ongoing Lingua-Multiverse study (R01AG080469).</li>
+</ul>
+
+        <h5>What participants will do</h5>
+        <p>At the start of the study and again two years later, participants will complete:</p>
+        <ul>
+<li>3 days of home-based, 24-hour EEG and 7 days of actigraphy;</li>
+<li>a structured nap and sleep diary;</li>
+<li>a standard set of cognitive tests.</li>
+</ul>
+        <p>At MGH, participants will also provide blood samples for AD biomarkers at both visits. At UCSF, the study builds on ongoing blood biomarker and brain imaging work.</p>
+
+        <h5>The TRACE framework</h5>
+        <p>We will describe each person’s napping along five dimensions, together called <strong>TRACE</strong>:</p>
+        <ul>
+<li><strong>T</strong>iming &mdash; when naps happen (for example, morning versus afternoon);</li>
+<li><strong>R</strong>hythm &mdash; how regular naps are and whether they are intentional;</li>
+<li><strong>A</strong>rchitecture &mdash; the sleep stages within a nap, such as slow-wave and REM sleep;</li>
+<li><strong>C</strong>ultural context &mdash; napping norms and practices;</li>
+<li><strong>E</strong>pisodes &mdash; how long and how often people nap.</li>
+</ul>
+
+        <h5>Specific aims</h5>
+        <ul>
+<li><strong>Aim 1:</strong> Characterize multidimensional napping profiles and how they change over two years.</li>
+<li><strong>Aim 2:</strong> Examine how napping profiles relate to cognitive performance and decline. We expect more frequent, longer, and morning naps&mdash;and unintentional naps in particular&mdash;to be linked with lower cognition and faster decline, and we will test whether cultural background shapes these links.</li>
+<li><strong>Aim 3:</strong> Link napping profiles to AD/ADRD biology, including the blood biomarker phosphorylated tau 217 (p-tau217) and brain imaging measures.</li>
+</ul>
+
+        <p>iNap will be the first study to combine gold-standard EEG with actigraphy and nap diaries to profile daytime naps objectively. By separating potentially harmful nap patterns from adaptive ones, the findings will help establish napping as a measurable marker of AD/ADRD risk and progression and inform targeted behavioral strategies for prevention.</p>
+      </div>
+    </section>
+
+    <div class="pb-5"></div>
+
+    <section id="inap-news" class="section" aria-labelledby="inap-news-title">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-6 text-center">
+            <div class="section-title">
+              <h2 id="inap-news-title">iNap News</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline" id="inap-news-timeline">
+          <div class="timeline-item">
+            <div class="timeline-icon blink_me">
+              <p><i class="bi bi-bell-fill" aria-hidden="true"></i></p>
+            </div>
+            <div class="timeline-content card shadow-sm">
+              <div class="card-body">
+                <h5 class="card-subtitle text-muted"><time datetime="2026-12-10">December 10, 2026</time></h5>
+                <h5 class="card-title">iNap Awarded NIA R01 Grant (R01AG103730)!</h5>
+                <p class="card-text">We are thrilled to announce that iNap (Integrative Napping Assessment and Alzheimer’s Pathophysiology) has been funded by the National Institute on Aging through an R01 grant (R01AG103730). Led by Dr. Peng Li (MGH) and Dr. Yue Leng (UCSF), iNap will combine home EEG, actigraphy, and nap diaries to profile daytime napping in older Chinese American and non-Hispanic White adults, and examine how napping relates to cognitive decline and Alzheimer’s disease biomarkers. Stay tuned for updates as we prepare to launch the study.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pb-5"></div>
+
+    <section id="inap-get-involved" class="section study-section bg-light" aria-labelledby="inap-get-involved-title">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-6 text-center">
+            <div class="section-title">
+              <h2 id="inap-get-involved-title">Get Involved</h2>
+            </div>
+          </div>
+        </div>
+
+        <p><strong><i class="bi bi-person-add me-1" aria-hidden="true"></i>Stay tuned — recruitment will open soon!</strong></p>
+        <p>iNap is not yet recruiting participants. When enrollment opens, we will post eligibility requirements, details about participation, and instructions for getting in touch with the study team here.</p>
+        <p>For general questions about iNap, please <a href="mailto:pli9@mgh.harvard.edu">email the Principal Investigator, Dr. Peng Li</a>.</p>
+      </div>
+    </section>
+
+    <div class="pb-5"></div>
+
+    <section id="inap-researchers" class="section" aria-labelledby="inap-researchers-title">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-6 text-center">
+            <div class="section-title">
+              <h2 id="inap-researchers-title">iNap Researchers</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="row text-center g-4">
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12 d-flex">
+            <div class="our-team w-100 mb-0 d-flex flex-column">
+              <div class="team_img">
+                <p><img src="/assets/images/team/pli.JPG" class="img-fluid" alt="Peng Li" width="200" height="200" style="width: 100%;" loading="lazy" /></p>
+                <ul class="social" aria-label="Peng Li profiles">
+<li><a href="https://researchers.mgh.harvard.edu/profile/14463836/Peng-Li" target="_blank" rel="noopener noreferrer" title="MGH research profile" aria-label="Peng Li institutional profile (opens in a new tab)"><i class="bi bi-browser-chrome" aria-hidden="true"></i></a></li>
+<li><a href="https://www.linkedin.com/in/pliphd/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Peng Li on LinkedIn (opens in a new tab)"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+</ul>
+              </div>
+              <div class="team-content flex-grow-1 px-2">
+                <h3 class="title" style="text-transform: none;">Peng Li</h3>
+                <p><span class="post">Principal Investigator</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12 d-flex">
+            <div class="our-team w-100 mb-0 d-flex flex-column">
+              <div class="team_img">
+                <p><img src="/assets/images/team/yleng.jpeg" class="img-fluid" alt="Yue Leng" width="200" height="200" style="width: 100%;" loading="lazy" /></p>
+                <ul class="social" aria-label="Yue Leng profiles">
+<li><a href="https://profiles.ucsf.edu/yue.leng" target="_blank" rel="noopener noreferrer" title="UCSF Profiles" aria-label="Yue Leng institutional profile (opens in a new tab)"><i class="bi bi-browser-chrome" aria-hidden="true"></i></a></li>
+</ul>
+              </div>
+              <div class="team-content flex-grow-1 px-2">
+                <h3 class="title" style="text-transform: none;">Yue Leng</h3>
+                <p><span class="post">Multiple Principal Investigator</span></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Co-investigators are listed alphabetically by last name. -->
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12 d-flex">
+            <div class="our-team w-100 mb-0 d-flex flex-column">
+              <div class="team_img">
+                <p><img src="/assets/images/team/khu.jpg" class="img-fluid" alt="Kun Hu" width="200" height="200" style="width: 100%;" loading="lazy" /></p>
+                <ul class="social" aria-label="Kun Hu profiles">
+<li><a href="https://researchers.mgh.harvard.edu/profile/14426572/Kun-Hu" target="_blank" rel="noopener noreferrer" title="MGH research profile" aria-label="Kun Hu institutional profile (opens in a new tab)"><i class="bi bi-browser-chrome" aria-hidden="true"></i></a></li>
+<li><a href="https://www.linkedin.com/in/kun-hu-1a898130/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="Kun Hu on LinkedIn (opens in a new tab)"><i class="fa fa-linkedin" aria-hidden="true"></i></a></li>
+</ul>
+              </div>
+              <div class="team-content flex-grow-1 px-2">
+                <h3 class="title" style="text-transform: none;">Kun Hu</h3>
+                <p><span class="post">Co-Investigator</span></p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-4 col-sm-6 col-12 d-flex">
+            <div class="our-team w-100 mb-0 d-flex flex-column">
+              <div class="team_img">
+                <p><img src="/assets/images/team/bltee.jpg" class="img-fluid" alt="Boon Lead Tee" width="200" height="200" style="width: 100%;" loading="lazy" /></p>
+                <ul class="social" aria-label="Boon Lead Tee profiles">
+<li><a href="https://memory.ucsf.edu/people/boon-lead-tee" target="_blank" rel="noopener noreferrer" title="UCSF Memory and Aging Center profile" aria-label="Boon Lead Tee institutional profile (opens in a new tab)"><i class="bi bi-browser-chrome" aria-hidden="true"></i></a></li>
+</ul>
+              </div>
+              <div class="team-content flex-grow-1 px-2">
+                <h3 class="title" style="text-transform: none;">Boon Lead Tee</h3>
+                <p><span class="post">Co-Investigator</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end researcher row -->
+      </div>
+    </section>
+
+    <div class="pb-5"></div>
+
+    <section id="inap-sponsors" class="section study-section bg-light" aria-labelledby="inap-sponsors-title">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-6 text-center">
+            <div class="section-title">
+              <h2 id="inap-sponsors-title">Sponsors</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="row align-items-center justify-content-center">
+          <div class="col-md-4 text-center mb-3 mb-md-0">
+            <p><img src="/assets/images/logopic/nih-nia-logo.svg" class="img-fluid" alt="National Institutes of Health, National Institute on Aging" style="width: 100%; max-width: 280px; height: auto;" loading="lazy" /></p>
+          </div>
+          <div class="col-md-8">
+            <h5>National Institutes of Health — National Institute on Aging</h5>
+            <ul>
+<li><strong>R01AG103730</strong> &mdash; iNap study</li>
+</ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pb-5"></div>
+
+    <section id="inap-support" class="section study-section" aria-labelledby="inap-support-title">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-7 col-md-6 text-center">
+            <div class="section-title">
+              <h2 id="inap-support-title">Supporting iNap</h2>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <h5>Help advance research on napping, sleep, and brain health.</h5>
+          <p>
+<img src="/assets/images/logopic/gift.png" class="img-fluid" alt="Gift" width="15%" style="float: left; margin: 0 10px 0 0;" />
+Your gift can help expand iNap’s research into how daytime napping relates to Alzheimer’s disease and cognitive aging, and help bring this work to more diverse communities of older adults. We appreciate your generosity and commitment to discovery.
+</p>
+
+          <p class="text-info">To make a donation, please <a href="mailto:pli9@mgh.harvard.edu"><i class="bi bi-envelope-at-fill" style="margin-right:3px" aria-hidden="true"></i>email the PI, Dr. Peng Li</a>. We will connect you with the Development Office of Mass General Brigham (MGB).</p>
+          <p class="text-info">Alternatively, <a href="mailto:MGHDEVELOPMENT@mgb.org"><i class="bi bi-envelope-at-fill" style="margin-right:3px" aria-hidden="true"></i>email the MGB Development Office</a> and specify that you would like to make a donation to the <strong>Laboratory for Sleep and Digital Health</strong> for <strong>the iNap Study</strong>.</p>
+        </div>
+      </div>
+    </section>
+
+  </div>
+  <!-- end main content col -->
+</div>
+<!-- end top container -->
+
+</div>
+</div>
+
+    <!-- Back to top button -->
+    <button type="button" class="btn btn-light btn-floating btn-lg" id="btn-back-to-top">
+      <i class="bi bi-arrow-up-square"></i>
+    </button>
+
+        <div class="footer-clean">
+        <footer>
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-xs-6 col-sm-6 col-md-6 item">
+                        <h3>About</h3>
+                            <p>Site powered by <a href="https://jekyllrb.com">Jekyll</a> and uses <a href="http://www.getbootstrap.com">Bootstrap</a>. The theme is adapted from <a href="http://www.bootswatch.com">Bootswatch</a> with customization.</p>
+                    </div>
+                    <div class="col-xs-6 col-sm-6 col-md-6 item">
+                        <h3>Contact</h3>
+                            149 13th Street,  
+			          Boston, MA 02129  
+				    (<a href="https://maps.app.goo.gl/1RbVE8kDMMLjVHje7">Maps</a>)
+                    </div>
+                    <div class="item social">
+                        <a href="https://twitter.com/PengLiBME" target="_blank"><i class="bi bi-twitter"></i></a>
+                        <a href="https://www.linkedin.com/in/pliphd/" target="_blank"><i class="bi bi-linkedin"></i></a>
+                        <p class="copyright">Li Lab © 2022-<script>document.write(new Date().getFullYear())</script></p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+
+    <!-- below JS support is needed for some contents to work properly (such as the carousel and navbar, gallery) -->
+    <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.14.7/dist/umd/popper.min.js" integrity="sha384-UO2eT0CpHqdSJQ6hJty5KVphtPhzWj9WO1clHTMGa3JDZwrnQq4sF86dIHNDz0W1" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://use.fontawesome.com/85f27d592b.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
+    <script>
+      Fancybox.bind('[data-fancybox="gallery"]', {
+        //
+      });    
+    </script>
+
+    <!-- personalized JS support -->
+    <script src="https://pliphd.github.io/assets/js/back_to_top.js"></script>
+    <script src="https://pliphd.github.io/assets/js/reading_time.js"></script>
+    <script src="https://pliphd.github.io/assets/js/modal.js"></script>
+    <script src="https://pliphd.github.io/assets/js/gallery.js"></script>
+    <script src="https://pliphd.github.io/assets/js/roots_gallery.js"></script>
+    <script>
+      $(document).ready(function(){
+        $("[rel=tooltip]").tooltip({ placement: 'top'});
+      });
+    </script>
+
+  </body>
+
+</html>
